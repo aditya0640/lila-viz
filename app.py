@@ -213,7 +213,7 @@ def build_figure(
                     fig.add_trace(go.Scatter(
                         x=traj["px"], y=traj["py"],
                         mode="lines",
-                        line=dict(color="rgba(59,130,246,0.5)", width=1.5),
+                        line=dict(color="rgba(99,179,255,0.85)", width=2.5),
                         name="Human Path",
                         legendgroup="human_path",
                         showlegend=False,
@@ -250,7 +250,7 @@ def build_figure(
                     fig.add_trace(go.Scatter(
                         x=traj["px"], y=traj["py"],
                         mode="lines",
-                        line=dict(color="rgba(249,115,22,0.4)", width=1),
+                        line=dict(color="rgba(255,140,50,0.85)", width=2),
                         name="Bot Path",
                         legendgroup="bot_path",
                         showlegend=False,
