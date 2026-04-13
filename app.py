@@ -399,6 +399,16 @@ def main():
         match_options = ["All matches"] + sorted(df_date["match_id_display"].unique())
         selected_match = st.selectbox("Match", match_options)
 
+        # Timeline (right below match selector, single match only)
+        timeline_pct = 100
+        if selected_match != "All matches":
+            st.slider(
+                "Match progress (%)", 0, 100, 100,
+                key="timeline_pct",
+                help="Scrub to replay the match from the start"
+            )
+            timeline_pct = st.session_state.timeline_pct
+
         st.divider()
 
         # Layers
@@ -416,17 +426,6 @@ def main():
             ["None", "Traffic", "Kill Zones", "Death Zones", "Loot Zones"],
             horizontal=False,
         )
-
-        st.divider()
-
-        # Timeline (single match only)
-        timeline_pct = 100
-        if selected_match != "All matches":
-            st.header("Timeline")
-            timeline_pct = st.slider(
-                "Match progress (%)", 0, 100, 100,
-                help="Scrub to replay the match from the start"
-            )
 
     # ---- FILTER DATA ----
     if selected_match == "All matches":
