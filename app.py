@@ -104,16 +104,11 @@ def load_all_data() -> pd.DataFrame:
     frames = []
 
     for item in sorted(DATA_PATH.iterdir()):
-        if item.is_dir():
-            # Date subfolder (e.g. February_11/)
-            date_label = item.name
-            for filepath in item.iterdir():
-                result = _load_parquet_file(filepath, date_label)
-                if result is not None:
-                    frames.append(result)
-        elif item.suffix == "" or item.name.endswith(".nakama-0"):
-            # Flat parquet file directly in data/ — treat as February_10
-            result = _load_parquet_file(item, "February_10")
+        if not item.is_dir():
+            continue
+        date_label = item.name
+        for filepath in item.iterdir():
+            result = _load_parquet_file(filepath, date_label)
             if result is not None:
                 frames.append(result)
 
