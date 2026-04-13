@@ -53,7 +53,7 @@ EVENT_COLORS = {
     "Kill":          "#ef4444",   # red
     "Killed":        "#a855f7",   # purple
     "BotKill":       "#10b981",   # emerald
-    "BotKilled":     "#f59e0b",   # amber
+    "BotKilled":     "#1d4ed8",   # dark blue
     "KilledByStorm": "#06b6d4",   # cyan
     "Loot":          "#facc15",   # yellow (gold)
 }
@@ -484,7 +484,7 @@ def main():
             ("Kill",       "#ef4444"),
             ("Killed",     "#a855f7"),
             ("BotKill",    "#10b981"),
-            ("BotKilled",  "#f59e0b"),
+            ("BotKilled",  "#1d4ed8"),
             ("KilledByStorm", "#06b6d4"),
             ("Loot",       "#facc15"),
         ]
