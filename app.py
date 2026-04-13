@@ -55,7 +55,7 @@ EVENT_COLORS = {
     "BotKill":       "#10b981",   # emerald
     "BotKilled":     "#f59e0b",   # amber
     "KilledByStorm": "#06b6d4",   # cyan
-    "Loot":          "#84cc16",   # lime
+    "Loot":          "#facc15",   # yellow (gold)
 }
 
 EVENT_SYMBOLS = {
@@ -486,7 +486,7 @@ def main():
             ("BotKill",    "#10b981"),
             ("BotKilled",  "#f59e0b"),
             ("KilledByStorm", "#06b6d4"),
-            ("Loot",       "#84cc16"),
+            ("Loot",       "#facc15"),
         ]
         for label, color in legend_items:
             st.markdown(
